@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-current.dtd">
+
+<suite name="QA Automation Test Suite" parallel="methods" thread-count="3">
+    
+    <parameter name="browser" value="chrome"/>
+    
+    <test name="Login Tests">
+        <classes>
+            <class name="com.qa.automation.tests.LoginTests">
+                <methods>
+                    <include name="testValidLogin"/>
+                    <include name="testInvalidLogin"/>
+                    <include name="testForgotPasswordLink"/>
+                    <include name="testLoginPageElements"/>
+                    <include name="testEmptyCredentialsValidation"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
